@@ -1,4 +1,4 @@
-import Image from "next/image";
+/*import Image from "next/image";
 
 export default function Home() {
   return (
@@ -99,5 +99,31 @@ export default function Home() {
         </a>
       </footer>
     </div>
+  );
+}
+*/
+
+export default function Home() {
+  return (
+    <main className="flex min-h-screen flex-col items-center justify-center bg-gray-50 text-gray-800 p-6">
+      <h1 className="text-5xl font-bold mb-4">Taskflow</h1>
+      <p className="text-lg mb-8 text-center max-w-xl">
+        Organize your work, track your progress, and boost productivity with our simple task management app.
+      </p>
+      <div className="flex gap-4">
+        <a
+          href="/signup"
+          className="rounded-xl bg-blue-600 px-6 py-3 text-white font-semibold shadow hover:bg-blue-700"
+        >
+          Get Started
+        </a>
+        <a
+          href="/login"
+          className="rounded-xl border border-gray-300 px-6 py-3 font-semibold text-gray-700 hover:bg-gray-100"
+        >
+          Log In
+        </a>
+      </div>
+    </main>
   );
 }
